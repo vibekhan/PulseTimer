@@ -1,0 +1,8 @@
+{
+  "name": "PulseTimer",
+  "description": "A workout interval timer and repeating alarm app with custom sound notifications, background execution, and Light/Holo Dark themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
